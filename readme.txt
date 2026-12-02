@@ -1,10 +1,10 @@
 === KKiapay For Give ===
 Contributors: shadaiali
 Tags: credit card, mobile money, africa payment,online payment, give
-Requires at least: 6.0
-Tested up to: 6.4.3
+Requires at least: 6.8
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 2.1.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -77,3 +77,9 @@ If you get stuck, you can ask for help  [Help Gesk](https://kkiapay.zendesk.com/
 1. The settings panel used to configure the gateway.
 2. Normal checkout with Kkiapay.
 5. KkiaPay checkout modal.
+== Changelog ==
+
+= 2.1.0 =
+* Important update: security fixes and improved payment verification.
+* Fixed classic (option-based) donation forms.
+* Requires WordPress 6.8+ and GiveWP 3.0+, tested up to WordPress 7.1.
