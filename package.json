@@ -1,12 +1,7 @@
 {
+  "name": "kkiapay-give",
+  "private": true,
   "scripts": {
-    "zip": "node src/zip.js"
-  },
-  "devDependencies": {
-    "fs-extra": "^11.2.0",
-    "zip-a-folder": "^3.1.6"
-  },
-  "dependencies": {
-    "tslib": "^2.6.2"
+    "zip": "rm -f kkiapay-give.zip && zip -rq kkiapay-give.zip include languages kkiapay-give-plugin.php CHANGELOG.md LICENSE README.md readme.txt -x '*.DS_Store'"
   }
 }
